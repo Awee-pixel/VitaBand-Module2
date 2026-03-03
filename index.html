@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VitaBand — Smart Fitness Band for Better Health</title>
+  <meta name="description" content="VitaBand helps you track steps, heart rate, sleep and workouts. Build healthy habits with simple daily insights." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<header>
+  <!-- Mobile menu overlay + drawer -->
+<div class="mobileOverlay" id="mobileOverlay" aria-hidden="true"></div>
+
+<aside class="mobileMenu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+  <div class="mmTop">
+    <div class="mmBrand">
+      <div class="logo" aria-hidden="true"><span>VB</span></div>
+      <div>
+        <div class="mmTitle">VitaBand</div>
+        <div class="mmSub">fitness & health</div>
+      </div>
+    </div>
+    <button class="mmClose" id="mmClose" aria-label="Close menu">✕</button>
+  </div>
+
+  <nav class="mmLinks">
+    <a href="#features" class="mmLink">Features</a>
+    <a href="#benefits" class="mmLink">Benefits</a>
+    <a href="#models" class="mmLink">Models</a>
+    <a href="#reviews" class="mmLink">Reviews</a>
+    <a href="#faq" class="mmLink">FAQ</a>
+  </nav>
+
+  <div class="mmActions">
+    <a class="btn primary" href="#models">Catalog</a>
+    <a class="btn" href="#reviews">See reviews</a>
+  </div>
+
+  <div class="mmNote">
+    Tip: tap outside the menu to close.
+  </div>
+</aside>
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="VitaBand Home">
+        <div class="logo" aria-hidden="true"><span>VB</span></div>
+        <div>
+          VitaBand
+          <small>fitness & health</small>
+        </div>
+      </a>
+
+      <nav class="navlinks" aria-label="Navigation">
+        <a href="#features">Features</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#models">Models</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="right">
+        <a class="btn ghost" href="#models">Catalog</a>
+        <button class="btn burger" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="slide active" style="background-image:url('AR-Blog-2.png')"></div>
+      <div class="slide" style="background-image:url('b283ae5d83.jpg')"></div>
+      <div class="slide" style="background-image:url('girl-checking-fitness-tracker-2025-01-29-09-31-08-utc.webp')"></div>
+    </div>
+    <div class="hero-overlay" id="heroOverlay"></div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="pill">● Daily health tracking made simple</div>
+          <h1 class="h1">VitaBand — your smart fitness band for healthier habits</h1>
+          <p class="lead">
+            Track steps, heart rate, sleep and workouts. Set goals, get gentle reminders and see your progress every day.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="#models">Choose a model</a>
+            <a class="btn" href="#features">See features</a>
+          </div>
+
+          <div class="hero-controls" aria-label="Hero photo controls">
+            <button class="arrow" id="heroPrev" aria-label="Previous photo">←</button>
+            <button class="arrow" id="heroNext" aria-label="Next photo">→</button>
+            <div class="dots" id="heroDots" aria-label="Photo dots"></div>
+            <span class="tiny" style="margin-left:auto"></span>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <b id="statSteps">0</b>
+              <span>steps (demo)</span>
+            </div>
+            <div class="stat">
+              <b id="statSleep">0h 0m</b>
+              <span>sleep (demo)</span>
+            </div>
+            <div class="stat">
+              <b id="statHr">0</b>
+              <span>heart rate (demo)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mock device -->
+        <aside class="device" aria-label="VitaBand screen preview">
+          <div class="device-screen">
+            <div class="screen-top">
+              <span>VitaBand</span>
+              <span id="clock">00:00</span>
+            </div>
+
+            <div class="rings">
+              <div class="ring">
+                <div class="title">
+                  <span>Activity</span>
+                  <span class="tiny" id="aPct">0%</span>
+                </div>
+                <div class="bar"><i id="aBar"></i></div>
+                <b><span id="aSteps">0</span> steps</b>
+                <span class="tiny">Goal: 10,000</span>
+              </div>
+
+              <div class="ring">
+                <div class="title">
+                  <span>Sleep</span>
+                  <span class="tiny" id="sPct">0%</span>
+                </div>
+                <div class="bar"><i id="sBar"></i></div>
+                <b><span id="sSleep">0h 0m</span></b>
+                <span class="tiny">Goal: 8 hours</span>
+              </div>
+
+              <div class="ring">
+                <div class="title">
+                  <span>Heart rate</span>
+                  <span class="tiny">bpm</span>
+                </div>
+                <div class="bar"><i id="hBar"></i></div>
+                <b><span id="hHr">0</span> bpm</b>
+                <span class="tiny">Resting (demo)</span>
+              </div>
+            </div>
+
+            <p class="note">
+              * This is a uni demo website for an English project. Values shown are sample data.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title">VitaBand Features</h2>
+      <p class="section-sub">
+        Everything you need for everyday health tracking: activity, sleep and key body metrics — in one simple experience.
+      </p>
+
+      <div class="grid3">
+        <div class="card">
+          <div class="icon">👣</div>
+          <h3>Steps & calories</h3>
+          <p>Track daily movement and estimated calories to stay consistent with your routine.</p>
+        </div>
+        <div class="card">
+          <div class="icon">❤️</div>
+          <h3>24/7 heart rate</h3>
+          <p>Monitor heart rate trends and train more safely by understanding your intensity.</p>
+        </div>
+        <div class="card">
+          <div class="icon">😴</div>
+          <h3>Sleep tracking</h3>
+          <p>See how long you sleep and how your sleep quality changes over time.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🩸</div>
+          <h3>SpO₂ (oxygen)</h3>
+          <p>Helpful for understanding recovery and fatigue during demanding days.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🏃</div>
+          <h3>Workout modes</h3>
+          <p>Walking, running and more — with a timer, basic stats and easy summaries.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🔔</div>
+          <h3>Smart reminders</h3>
+          <p>Move reminders, hydration nudges and bedtime prompts to support healthy habits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits">
+    <div class="container">
+      <h2 class="section-title">Why it helps your health</h2>
+      <p class="section-sub">
+        A fitness band doesn’t replace a doctor, but it helps you notice patterns and build better habits day by day.
+      </p>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Benefits</h3>
+          <ul class="list">
+            <li><b>Motivation:</b> you see progress and move more.</li>
+            <li><b>Safer workouts:</b> heart rate helps you avoid overtraining.</li>
+            <li><b>Better recovery:</b> sleep data shows how consistent your routine is.</li>
+            <li><b>Awareness:</b> health becomes measurable, not “guesswork”.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Important notes</h3>
+          <ul class="list">
+            <li>Consumer sensors may have <b>measurement error</b>, especially during movement.</li>
+            <li>If you feel unwell, <b>contact a doctor</b> — don’t rely only on a gadget.</li>
+            <li>The real results come from <b>consistency</b>, not the device alone.</li>
+          </ul>
+          <p class="note">This section makes the project look more “serious” and realistic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODELS -->
+  <section id="models">
+    <div class="container">
+      <h2 class="section-title">VitaBand Lineup</h2>
+
+      <div class="card" style="padding:0">
+        <table aria-label="VitaBand model comparison">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Display</th>
+              <th>Heart rate</th>
+              <th>Sleep</th>
+              <th>SpO₂</th>
+              <th>Battery</th>
+              <th>Best for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>VitaBand Lite</b></td>
+              <td>Mono</td>
+              <td class="ok">✓</td>
+              <td class="ok">✓</td>
+              <td class="no">—</td>
+              <td>Up to 10 days</td>
+              <td>School + everyday activity</td>
+            </tr>
+            <tr>
+              <td><b>VitaBand Pro</b></td>
+              <td>AMOLED</td>
+              <td class="ok">✓</td>
+              <td class="ok">✓</td>
+              <td class="ok">✓</td>
+              <td>Up to 14 days</td>
+              <td>Sports + sleep improvement</td>
+            </tr>
+            <tr>
+              <td><b>VitaBand Ultra</b></td>
+              <td>AMOLED + Always On</td>
+              <td class="ok">✓</td>
+              <td class="ok">✓</td>
+              <td class="ok">✓</td>
+              <td>Up to 7 days</td>
+              <td>Maximum features</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn primary" href="#reviews">See reviews</a>
+        <a class="btn" href="#faq">Go to FAQ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="container">
+      <h2 class="section-title">Customer reviews & rating (demo)</h2>
+      <p class="section-sub">
+        A realistic “store-like” block: rating summary + review cards you can scroll left/right.
+      </p>
+
+      <div class="ratingRow">
+        <div class="ratingBox">
+          <div class="ratingTop">
+            <div class="ratingBrand">
+              <div class="logo" aria-hidden="true"><span>VB</span></div>
+              <div>
+                VitaBand Store
+                <div class="tiny">Customer feedback</div>
+              </div>
+            </div>
+            <span class="badge">Verified reviews</span>
+          </div>
+
+          <div class="ratingBig">
+            <b>4.8</b>
+            <div>
+              <div class="stars" aria-label="4.8 stars">★ ★ ★ ★ ★</div>
+              <small>Based on <b>1,246</b> reviews (demo)</small>
+            </div>
+          </div>
+
+          <div class="ratingBars" aria-label="Rating distribution">
+            <div class="rline">
+              <span>5★</span>
+              <div class="rbar"><i id="rb5"></i></div>
+              <span style="text-align:right">78%</span>
+            </div>
+            <div class="rline">
+              <span>4★</span>
+              <div class="rbar"><i id="rb4"></i></div>
+              <span style="text-align:right">16%</span>
+            </div>
+            <div class="rline">
+              <span>3★</span>
+              <div class="rbar"><i id="rb3"></i></div>
+              <span style="text-align:right">4%</span>
+            </div>
+            <div class="rline">
+              <span>2★</span>
+              <div class="rbar"><i id="rb2"></i></div>
+              <span style="text-align:right">1%</span>
+            </div>
+            <div class="rline">
+              <span>1★</span>
+              <div class="rbar"><i id="rb1"></i></div>
+              <span style="text-align:right">1%</span>
+            </div>
+          </div>
+
+          <div class="ratingFoot">
+            <b>Note:</b> This rating block is a <b>demo</b> for a uni website and does not represent real store data.
+          </div>
+        </div>
+
+        <div class="carousel" aria-label="Reviews carousel">
+          <div class="carHeader">
+            <h3>What people say</h3>
+            <div class="carBtns">
+              <button class="carBtn" id="revPrev" aria-label="Previous review">←</button>
+              <button class="carBtn" id="revNext" aria-label="Next review">→</button>
+            </div>
+          </div>
+
+          <div class="track" id="revTrack">
+            <article class="review">
+              <div class="revTop">
+                <div class="avatar">E</div>
+                <div>
+                  <div class="revName">Erbol</div>
+                  <div class="revDate">15 Apr 2026</div>
+                </div>
+              </div>
+              <div class="revStars">★★★★★</div>
+              <p class="revText">Great fitness band for the price. Steps and heart rate look consistent, and the battery lasts long.</p>
+              <span class="revTag">Battery life</span>
+            </article>
+
+            <article class="review">
+              <div class="revTop">
+                <div class="avatar">S</div>
+                <div>
+                  <div class="revName">Svetlana</div>
+                  <div class="revDate">12 Apr 2026</div>
+                </div>
+              </div>
+              <div class="revStars">★★★★★</div>
+              <p class="revText">Bought it as a gift — very happy. The display is bright, sleep tracking is useful, and setup was easy.</p>
+              <span class="revTag">Easy to use</span>
+            </article>
+
+            <article class="review">
+              <div class="revTop">
+                <div class="avatar">E</div>
+                <div>
+                  <div class="revName">Evgeniy</div>
+                  <div class="revDate">27 Mar 2026</div>
+                </div>
+              </div>
+              <div class="revStars">★★★★☆</div>
+              <p class="revText">Works as described: heart rate, steps and workouts. I like the reminders — they actually help me move more.</p>
+              <span class="revTag">Reminders</span>
+            </article>
+
+            <article class="review">
+              <div class="revTop">
+                <div class="avatar">A</div>
+                <div>
+                  <div class="revName">Aigul</div>
+                  <div class="revDate">30 Mar 2026</div>
+                </div>
+              </div>
+              <div class="revStars">★★★★★</div>
+              <p class="revText">Looks stylish and feels light on the wrist. Sleep stats motivated me to go to bed earlier.</p>
+              <span class="revTag">Sleep tracking</span>
+            </article>
+
+            <article class="review">
+              <div class="revTop">
+                <div class="avatar">D</div>
+                <div>
+                  <div class="revName">Daniyar</div>
+                  <div class="revDate">02 Apr 2026</div>
+                </div>
+              </div>
+              <div class="revStars">★★★★★</div>
+              <p class="revText">The “daily goals” idea is simple but powerful. I reached 10k steps for the first time in months.</p>
+              <span class="revTag">Motivation</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <h2 class="section-title">FAQ</h2>
+      <p class="section-sub">Short answers make the website look real and complete.</p>
+
+      <details>
+        <summary>Is VitaBand 100% accurate?</summary>
+        <p>VitaBand is a consumer device. It is useful for tracking trends, but measurements may have some error, especially during motion.</p>
+      </details>
+
+      <details>
+        <summary>Can I use it without a phone?</summary>
+        <p>You can see basic stats on the band. A phone app is recommended for history, charts and detailed reports.</p>
+      </details>
+
+      <details>
+        <summary>Is it good for school workouts?</summary>
+        <p>Yes. Steps, heart rate and simple workout modes are enough to monitor intensity and build a routine.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <div>© <span id="year"></span> VitaBand (English class project)</div>
+      <div>Theme: turquoise + dark gray • Built with HTML/CSS/JS</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
